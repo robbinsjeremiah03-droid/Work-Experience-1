@@ -768,7 +768,7 @@ img {
   }
 
   .site-header--home nav {
-    width: 100%;
+    width: auto;
 
   }
 
@@ -786,11 +786,18 @@ img {
   .site-header--home .nav-links .btn {
     margin-left: 0;
   }
+
+  .site-header--home .container {
+    align-items: center;
+    flex-direction: row;
+    gap: 16px;
+  }
 }
 
 @media(max-width: 900px){
+
   .hero-inner {
-    flex-direction: column;
+    flex-direction: column-reverse;
     gap: 32px;
   }
 
@@ -889,8 +896,12 @@ img {
   .playbook-grid {
     grid-template-columns: none;
   }
-
   
+  .site-header--home .container {
+    flex-direction: column;
+    align-items: start;
+    gap: 16px;
+  }
 }
 
 @media (max-width: 480px) {
