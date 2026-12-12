@@ -206,7 +206,10 @@ img {
 }
 
 .site-header--home .container {
-  flex-wrap: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .site-header--home nav {
@@ -791,7 +794,7 @@ img {
     gap: 32px;
   }
 
-  .hero-img{
+  .hero-image{
     width: 100%;
     max-width: 600px;
     height: auto;
@@ -833,7 +836,7 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 
-  .hero-img {
+  .hero-image {
     width: 400px
   }
 }
