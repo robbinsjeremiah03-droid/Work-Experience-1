@@ -24,7 +24,8 @@
 
 @font-face {
   font-family: "inter";
-  src: url("fonts/inter-v20-latin/inter-v20-latin-700.woff2") format("woff2");
+  src: url("fonts/inter-v20-latin/inter-v20-latin-700.woff2") 
+  format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -239,8 +240,6 @@ img {
   );
 }
 
-.site-header--home .container {
-}
 
 .site-header--home nav {
   min-width: 0;
@@ -789,6 +788,13 @@ img {
 }
 
 @media (max-width: 900px) {
+
+  .hero-media {
+  width: 100%;
+  max-width: 600px;
+  flex: auto;
+}
+
   .feature-row {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -923,12 +929,4 @@ img {
   .site-header--home .nav-links {
     font-size: 14px;
   }
-}
-
-.form-trap{
-  position: absolute;
-  left: -9999px;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
 }
