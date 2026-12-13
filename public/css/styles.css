@@ -848,6 +848,12 @@ img {
   }
 }
 
+@media (max-width: 780px){
+  .site-header--home .container{
+    flex-direction: column;
+  }
+}
+
 @media (max-width: 600px) { 
 
   .site-header--home {
@@ -901,6 +907,7 @@ img {
     flex-direction: column;
     align-items: start;
     gap: 16px;
+    font-size: 16px;
   }
 }
 
@@ -919,5 +926,10 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .site-header--home .nav-links {
+    display: flex; 
+    font-size: 5px;
   }
 }
