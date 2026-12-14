@@ -858,9 +858,6 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 
-  .hero-image {
-    width: 400px
-  }
 }
 
 @media (max-width: 780px){
