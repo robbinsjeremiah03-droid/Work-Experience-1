@@ -16,6 +16,12 @@ form.addEventListener('submit', async (event) => {
   const data = Object.fromEntries(new FormData(form));
 
   try {
+    if (data.website || Date.now() - Number(formStartedAt.value) < 3000) {
+     form.reset();
+    formStartedAt.value = Date.now().toString();
+    statusEl.textContent = "Thanks, we'll be in touch within one business day.";
+    return;
+    }
     const response = await fetch('/contact', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
