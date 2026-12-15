@@ -20,6 +20,7 @@ form.addEventListener('submit', async (event) => {
      form.reset();
     formStartedAt.value = Date.now().toString();
     statusEl.textContent = "Thanks, we'll be in touch within one business day.";
+    statusEl.classList.add('form-status--success');
     return;
     }
     const response = await fetch('/contact', {
